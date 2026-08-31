@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+# 数据目录：只保留脚本，原始数据与预处理中间产物不入库
+data/*
+!data/__init__.py
+!data/prepare_amazon.py
+!data/embed_items.py
+
+# 训练 checkpoint
+*.pt
+
+# 早期实验结果
+results/gen/

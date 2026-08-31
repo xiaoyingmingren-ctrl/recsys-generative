@@ -1,0 +1,13 @@
+{
+  "n_items": 25612,
+  "num_levels": 3,
+  "codebook_size": 256,
+  "n_collisions": 3262,
+  "collision_rate": 0.1274,
+  "distinct_level_usage": [
+    190,
+    188,
+    201
+  ],
+  "recon_cosine": 0.79
+}

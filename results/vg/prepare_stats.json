@@ -1,0 +1,15 @@
+{
+  "dataset": "vg",
+  "reviews_path": "/root/autodl-tmp/recsys-generative/data/video/review_categories/Video_Games.jsonl",
+  "min_rating": 0.0,
+  "kcore": 5,
+  "min_seq_len": 5,
+  "n_raw_reviews": 4624615,
+  "n_after_dedup": 4555500,
+  "n_interactions": 814586,
+  "n_users": 94762,
+  "n_items": 25612,
+  "seq_len_mean": 8.6,
+  "seq_len_median": 6.0,
+  "seq_len_max": 473
+}
